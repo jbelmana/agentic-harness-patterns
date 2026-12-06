@@ -34,7 +34,8 @@ The relay tests drive the ledger API, loop driver, dashboard, and spawn script a
 ## Provenance & credits
 
 - Curated from a private monorepo; published with fresh history. Internal cross-references (slash commands, private rules paths) may dangle by design.
-- Two components of the private harness are deliberately **not** included: a research pipeline (`deep-research`) and a golden-task eval runner, both adapted from a collaborator's prior work. They are held back until that credit can be recorded with their author's agreement; `search-first` still references the research pipeline's interface.
+- One component of the private harness is deliberately **not** included: a research pipeline (`deep-research`) adapted from a collaborator's prior work. It is held back until that credit can be recorded with its author's agreement; `search-first` still references its interface.
+- The golden-task eval runner, also adapted from a collaborator's work, is published separately with his agreement and credit: [agent-evals](https://github.com/jbelmana/agent-evals).
 - The 200-LOC discipline enforced by `pre-tool-use-loc-check.js` was adopted from a teammate's codebase; the hook itself is original.
 - The workflow engine these tools orchestrate around is the open-source [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) — deliberately **not** included here; it is third-party work and the credit is theirs. This repo is the tooling layer built around it.
 - `.gitleaks.toml` extends gitleaks' default rules (`useDefault = true`) rather than replacing them — a config that omitted `extend` would load *zero* rules and report a vacuous all-clear (principle 2, above). Gitleaks runs over the full history in the same workflow as the tests — on every push to `main` and every pull request.
